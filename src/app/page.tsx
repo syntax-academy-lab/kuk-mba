@@ -285,17 +285,17 @@ async function HomeContent() {
         </>
       ) : (
         /* Signed-Out Academic Portal View */
-        <section className="rounded-2xl border border-[#e4dfd3] bg-white p-6 sm:p-10">
+        <section className="hero-panel rounded-[1.75rem] border p-6 sm:p-10">
           <div className="grid gap-8 lg:grid-cols-12 lg:items-center">
             <div className="space-y-4 lg:col-span-7">
-              <p className="text-xs font-semibold uppercase tracking-widest text-[#0f4c5c]">
+              <p className="text-xs font-semibold uppercase tracking-widest text-[#f6c56a]">
                 Kurukshetra University MBA · Exam Prep Workspace
               </p>
-              <h1 className="font-editorial text-3xl font-semibold leading-tight text-[#17191c] sm:text-4xl">
+              <h1 className="font-editorial text-3xl font-semibold leading-tight text-[#f8fbfa] sm:text-4xl">
                 Practice with source-cited questions built strictly from your MBA syllabi
                 and textbooks.
               </h1>
-              <p className="max-w-2xl text-sm leading-relaxed text-[#4f5661] sm:text-base">
+              <p className="max-w-2xl text-sm leading-relaxed text-[#d1dfdc] sm:text-base">
                 Every practice explanation and answer key traces back to an exact textbook page
                 or lecture slide. Separate calm untimed learning from timed exam simulation,
                 and track unit-by-unit mastery privately.
@@ -326,22 +326,22 @@ async function HomeContent() {
             </div>
 
             <div className="grid gap-3 sm:grid-cols-2 lg:col-span-5 lg:grid-cols-1">
-              <div className="rounded-xl border border-[#0f4c5c]/20 bg-[#e6f1f4]/50 p-4">
+              <div className="rounded-xl border border-[#b8ddd8]/25 bg-[#123f48]/75 p-4 shadow-lg shadow-black/10 backdrop-blur-sm">
                 <div className="flex items-center justify-between">
                   <ModeBadge mode="practice" />
-                  <span className="text-[11px] font-medium text-[#4f5661]">Untimed / Guided</span>
+                  <span className="text-[11px] font-medium text-[#c8d8d5]">Untimed / Guided</span>
                 </div>
-                <p className="mt-2 text-xs leading-relaxed text-[#4f5661]">
+                <p className="mt-2 text-xs leading-relaxed text-[#c8d8d5]">
                   Check answers immediately, inspect verbatim page citations, bookmark tricky
                   concepts, and drill weak syllabus units.
                 </p>
               </div>
-              <div className="rounded-xl border border-[#16222f]/20 bg-[#f3efe6]/80 p-4">
+              <div className="rounded-xl border border-[#f6c56a]/25 bg-[#2b2d2a]/70 p-4 shadow-lg shadow-black/10 backdrop-blur-sm">
                 <div className="flex items-center justify-between">
                   <ModeBadge mode="exam" />
-                  <span className="text-[11px] font-medium text-[#4f5661]">Countdown & Review</span>
+                  <span className="text-[11px] font-medium text-[#d9d7cc]">Countdown & Review</span>
                 </div>
-                <p className="mt-2 text-xs leading-relaxed text-[#4f5661]">
+                <p className="mt-2 text-xs leading-relaxed text-[#d9d7cc]">
                   Distraction-free exam room with countdown clock, question palette, review
                   flags, and explicit submit confirmation.
                 </p>
@@ -375,7 +375,7 @@ async function HomeContent() {
           {curriculum.subjects.map((subject) => (
             <article
               key={subject.id}
-              className="flex flex-col justify-between rounded-2xl border border-[#e4dfd3] bg-white p-6"
+              className="lift-on-hover flex flex-col justify-between rounded-2xl border border-[#e4dfd3] bg-white p-6"
             >
               <div>
                 <div className="flex flex-wrap items-center justify-between gap-2">

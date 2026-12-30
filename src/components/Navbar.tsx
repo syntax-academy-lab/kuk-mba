@@ -18,7 +18,7 @@ export function Navbar() {
   return (
     <Suspense
       fallback={
-        <header className="sticky top-0 z-40 border-b border-[#e4dfd3] bg-[#fbf9f5]/95 backdrop-blur">
+        <header className="glass-nav sticky top-0 z-40 border-b border-[#e4dfd3] backdrop-blur-xl">
           <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6">
             <span className="font-editorial text-lg font-semibold text-[#17191c]">
               KUK MBA Prep Studio
