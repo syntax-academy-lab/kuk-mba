@@ -147,4 +147,4 @@ export const { handlers, auth, signIn, signOut } = NextAuth({
       }
     },
   },
-});
+}); 
