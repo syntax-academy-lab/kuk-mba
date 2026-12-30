@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 :root {
-  --bg-canvas: #fbf9f5;
+  --bg-canvas: #f6f2ea;
   --bg-surface: #ffffff;
   --bg-muted: #f3efe6;
   --bg-exam-bar: #16222f;
@@ -41,10 +41,56 @@ html {
 
 body {
   background-color: var(--bg-canvas);
+  background-image:
+    radial-gradient(circle at 8% 0%, rgba(15, 76, 92, 0.08), transparent 28rem),
+    radial-gradient(circle at 92% 18%, rgba(180, 83, 9, 0.06), transparent 24rem),
+    linear-gradient(rgba(23, 25, 28, 0.018) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(23, 25, 28, 0.018) 1px, transparent 1px);
+  background-size: auto, auto, 34px 34px, 34px 34px;
   color: var(--ink-primary);
   font-family: var(--font-jakarta), system-ui, -apple-system, sans-serif;
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
+}
+
+.hero-panel {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-color: rgba(206, 225, 222, 0.22) !important;
+  background-color: #0c3038;
+  background-image:
+    linear-gradient(90deg, rgba(7, 29, 35, 0.96) 0%, rgba(7, 29, 35, 0.8) 46%, rgba(7, 29, 35, 0.32) 100%),
+    url('/study-desk-hero.png');
+  background-position: center, center;
+  background-size: cover;
+  box-shadow: 0 22px 70px rgba(15, 46, 54, 0.18);
+}
+
+.hero-panel::after {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.1) 0.7px, transparent 0.7px);
+  background-size: 7px 7px;
+  content: '';
+  opacity: 0.08;
+  pointer-events: none;
+}
+
+.glass-nav {
+  background-color: rgba(246, 242, 234, 0.82);
+  box-shadow: 0 1px 0 rgba(23, 25, 28, 0.04), 0 8px 24px rgba(23, 25, 28, 0.04);
+}
+
+.lift-on-hover {
+  transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+}
+
+.lift-on-hover:hover {
+  transform: translateY(-2px);
+  border-color: rgba(15, 76, 92, 0.32);
+  box-shadow: 0 14px 30px rgba(15, 76, 92, 0.08);
 }
 
 .font-editorial {

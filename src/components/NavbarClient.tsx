@@ -41,13 +41,13 @@ export function NavbarClient({ user, signOutAction }: NavbarClientProps) {
     href === "/" ? pathname === "/" : pathname.startsWith(href);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-[#e4dfd3] bg-[#fbf9f5]/95 backdrop-blur">
+    <header className="glass-nav sticky top-0 z-40 border-b border-[#e4dfd3] backdrop-blur-xl">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4 sm:px-6">
         <Link
           href="/"
           className="flex items-center gap-2.5 text-[#17191c] hover:opacity-90"
         >
-          <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#0f4c5c] text-white">
+          <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#0f4c5c] text-white shadow-[0_8px_18px_rgba(15,76,92,0.22)]">
             <GraduationCap className="h-5 w-5" aria-hidden="true" />
           </span>
           <span className="flex flex-col leading-tight">
